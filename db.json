@@ -1,0 +1,120 @@
+{
+  "products": [
+    { 
+      "id": "5",
+      "name": "Macbook Pro 2023",
+      "price": 55000000,
+      "image": "img/macbook.jpg",
+      "category": "laptop",
+      "hot": true,
+      "description": "MacBook Pro 2023 dùng chip Apple M2 Pro, màn hình Liquid Retina XDR, hiệu năng mạnh mẽ, pin lâu và thiết kế sang trọng."
+    },
+    {
+      "id": "6",
+      "name": "Dell XPS 13",
+      "price": 35000000,
+      "image": "img/dell.jpg",
+      "category": "laptop",
+      "hot": false,
+      "description": "Dell XPS 13 với màn hình InfinityEdge 13.4 inch, Intel Core thế hệ 12, thiết kế mỏng nhẹ, pin bền bỉ, phù hợp cho công việc."
+    },
+    {
+      "id": "7",
+      "name": "Asus Zenbook",
+      "price": 25000000,
+      "image": "img/asus.jpg",
+      "category": "laptop",
+      "hot": false,
+      "description": "Asus ZenBook với thiết kế siêu mỏng, màn hình OLED 14 inch, CPU Intel thế hệ mới, bàn phím NumberPad độc đáo."
+    },
+    {
+      "id": "8",
+      "name": "HP Envy",
+      "price": 20000000,
+      "image": "img/hp.jpg",
+      "category": "laptop",
+      "hot": false,
+      "description": "HP Envy sở hữu thiết kế kim loại sang trọng, màn hình 15.6 inch Full HD, hiệu năng mạnh mẽ với Intel Core i7, âm thanh Bang & Olufsen."
+    },
+    {
+      "id": "4fa6",
+      "name": "Tuấn Anh",
+      "price": 20000,
+      "category": "ccc",
+      "image": "áadada",
+      "description": "adad"
+    },
+    {
+      "id": "9ad4",
+      "name": "adad",
+      "price": 44444,
+      "category": "adada",
+      "image": "adada",
+      "description": "adada"
+    },
+    {
+      "id": "f450",
+      "name": "Iphone 17 promax",
+      "price": 15000000,
+      "category": "điện thoại",
+      "image": "img/xiaomi.jpg",
+      "description": ""
+    },
+    {
+      "id": "78e3",
+      "name": "Iphone 17 promax",
+      "price": 15000000,
+      "category": "điện thoại",
+      "image": "img/xiaomi.jpg",
+      "description": ""
+    },
+    {
+      "id": "8a4c",
+      "name": "Iphone 17 promax",
+      "price": 15000000,
+      "category": "điện thoại",
+      "image": "img/xiaomi.jpg",
+      "description": ""
+    }
+  ],
+  "users": [
+    {
+      "id": "1",
+      "name": "Nguyen Van A",
+      "email": "vana@example.com",
+      "password": "123456"
+    },
+    {
+      "id": "2",
+      "name": "Tran Thi B",
+      "email": "thib@example.com",
+      "password": "abcdef"
+    },
+    {
+      "id": "3",
+      "name": "Le Van C",
+      "email": "vanc@example.com",
+      "password": "qwerty"
+    },
+    {
+      "id": "e7b7",
+      "name": "Tuấn Anh",
+      "email": "phamthuc3182006@gmail.com",
+      "password": "111"
+    },
+    {
+      "id": "c5c7",
+      "name": "Tuấn Anh",
+      "email": "cccc@gmail.com",
+      "password": "123",
+      "role": "user"
+    },
+    {
+      "id": "1662",
+      "name": "Phạm Công Thức",
+      "email": "ccc@gmail.com",
+      "password": "111",
+      "role": "user"
+    }
+  ]
+}
